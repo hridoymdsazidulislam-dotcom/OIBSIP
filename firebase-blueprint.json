@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "HealthCheck": {
+      "title": "HealthCheck",
+      "description": "Placeholder entity; primary application data is stored in Express/MongoDB.",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "description": "Status string"
+        }
+      }
+    }
+  },
+  "firestore": {}
+}

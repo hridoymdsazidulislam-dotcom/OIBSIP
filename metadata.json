@@ -1,0 +1,6 @@
+{
+  "name": "PIZZA NOVA",
+  "description": "Artisan Pizza Delivery and Inventory Management Platform with Custom Pizza Builder, Live Order Tracking, and Admin Operations Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
